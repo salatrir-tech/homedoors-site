@@ -1,0 +1,16 @@
+# Pages CMS configuration for homedoors-site
+media:
+  input: assets
+  output: /assets
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: "."
+    format: "raw"
+    filename:
+      template: "{fields.slug}.html"
+    view:
+      fields: [slug]
+    fields:
+      - { name: slug, label: File name (no .html), type: string, required: true }
